@@ -1,0 +1,12 @@
+{
+  "name": "student-card-workspace",
+  "private": true,
+  "workspaces": [
+    "student-card"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=student-card-system",
+    "build": "npm run build --workspace=student-card-system",
+    "preview": "npm run preview --workspace=student-card-system"
+  }
+}
